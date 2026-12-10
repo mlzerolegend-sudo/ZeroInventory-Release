@@ -1,1 +1,1 @@
-Detail barang dibuat rapi dan compact: satu kartu ringkasan stok dan harga, spesifikasi grid 2 kolom, info lain dilipat, dan tombol aksi satu baris. Update langsung dari dalam aplikasi tanpa menghapus data.
+Perbaikan tampilan detail barang: harga modal, jual, dan margin sekarang tampil utuh tidak terpotong. Update langsung dari dalam aplikasi tanpa menghapus data.
