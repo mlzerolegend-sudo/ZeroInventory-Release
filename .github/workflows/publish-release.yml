@@ -1,0 +1,31 @@
+name: Publish release v1.2.0
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.2.0 >/dev/null 2>&1; then
+            echo "Release v1.2.0 already exists"
+            exit 0
+          fi
+          cat apk.part-* | base64 -d > Zero-Inventory-1.2.0.apk
+          echo "d2fac7f2e73274754467c8f669d9c623fc74f85ab28db4b7c4385a67794b751c  Zero-Inventory-1.2.0.apk" | sha256sum -c -
+          cat > notes.md <<'EOF'
+          UI baru hitam sporty racing (hitam-putih-merah), input barang 3 langkah yang lebih ringkas, dan update aplikasi langsung dari dalam aplikasi.
+
+          Penting untuk pengguna versi lama: ekspor backup JSON dulu dari menu Backup, lalu uninstall versi lama, install versi ini, dan impor backup-nya. Ini hanya sekali karena kunci penandatangan diganti menjadi kunci tetap; update berikutnya bisa langsung dari dalam aplikasi tanpa menghapus data.
+          EOF
+          gh release create v1.2.0 Zero-Inventory-1.2.0.apk --title "Zero Inventory 1.2.0" --notes-file notes.md
