@@ -1,1 +1,1 @@
-UI baru hitam sporty racing (hitam-putih-merah), input barang 3 langkah yang lebih ringkas, dan update aplikasi langsung dari dalam aplikasi.
+Detail barang dibuat rapi dan compact: satu kartu ringkasan stok dan harga, spesifikasi grid 2 kolom, info lain dilipat, dan tombol aksi satu baris. Update langsung dari dalam aplikasi tanpa menghapus data.
