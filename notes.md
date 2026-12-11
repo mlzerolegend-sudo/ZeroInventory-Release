@@ -1,6 +1,11 @@
-Zero Inventory 1.6.0 — Titip Jual + Data Aman
+Zero Inventory 1.7.0
 
-- Titip jual ke toko lain: titipkan barang, catat terjual, terima pembayaran, tarik barang, tagihan per toko.
-- Backup ke file: simpan, bagikan, impor dari file, keterangan backup terakhir.
-- Harga beli dan supplier saat stok masuk, modal rata-rata tertimbang.
-- Peringatan harga jual di bawah modal atau masih Rp0.
+Baru:
+- Kasir: diskon transaksi (tampil di struk, laba terkoreksi), ubah harga per barang di keranjang
+- Pengeluaran bisa diedit dan dicatat tanggal lampau, akses dari Beranda dan Laporan
+- Laporan per metode bayar: tunai, transfer, QRIS, titip jual
+- Pelanggan & motor: daftar pelanggan, riwayat servis, pengingat ganti oli
+- Kasir bisa pilih pelanggan, transaksi tercatat ke riwayat pelanggan dan nama tampil di struk
+- Backup menyertakan pelanggan dan riwayat servis
+
+Data lama tetap aman, update langsung tanpa hapus aplikasi.
