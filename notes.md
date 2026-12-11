@@ -1,5 +1,7 @@
-Zero Inventory 1.3.1
+Zero Inventory 1.4.0 — POS Bengkel
 
-- Kolom PL (harga katalog) dan Diskon % di form tambah/edit barang untuk semua kategori.
-- Harga modal terhitung otomatis dari PL dikurangi diskon, sama seperti rumus price list.
-- Diskon bisa pakai koma, misalnya 31,5%.
+- Desain baru Dashboard Kartu, tema terang/gelap bisa diganti.
+- Kasir penjualan barang dan jasa, stok berkurang otomatis.
+- Pengeluaran: listrik, air, bensin, sewa, gaji, alat, lain-lain.
+- Laporan laba bersih, penjualan, pengeluaran, terlaris per periode.
+- Input barang manual dengan rumus PL dan diskon, info price list di detail barang.
