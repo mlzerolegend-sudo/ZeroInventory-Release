@@ -1,1 +1,1 @@
-Perbaikan tampilan detail barang: harga modal, jual, dan margin sekarang tampil utuh tidak terpotong. Update langsung dari dalam aplikasi tanpa menghapus data.
+Tambah dan edit barang sekarang 1 layar compact dan rapi. Ada katalog Price List ban dan oli (294 item): pilih tipe dan ukuran, nama, merek, spesifikasi, harga modal, dan harga jual terisi otomatis. Update langsung dari dalam aplikasi tanpa menghapus data.
