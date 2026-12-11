@@ -1,7 +1,7 @@
-Zero Inventory 1.4.0 — POS Bengkel
+Zero Inventory 1.5.0 — Perbaikan Audit + Struk
 
-- Desain baru Dashboard Kartu, tema terang/gelap bisa diganti.
-- Kasir penjualan barang dan jasa, stok berkurang otomatis.
-- Pengeluaran: listrik, air, bensin, sewa, gaji, alat, lain-lain.
-- Laporan laba bersih, penjualan, pengeluaran, terlaris per periode.
-- Input barang manual dengan rumus PL dan diskon, info price list di detail barang.
+- Struk penjualan setelah bayar, bisa dibagikan via WhatsApp, uang diterima dan kembalian.
+- Pengaturan toko: nama, alamat, nomor telepon/WA tampil di struk.
+- Riwayat penjualan dan pembatalan transaksi.
+- Alasan stok keluar dibersihkan (Rusak/Hilang/Koreksi/Lainnya), aksi cepat Masuk, barang habis tampil di kasir.
+- Total aset barang dan potensi penjualan di beranda.
